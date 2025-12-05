@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/EmployeeManagementEF/">
+    <Project Path="EmployeeManagement.Application/EmployeeManagement.Application.csproj" />
+    <Project Path="EmployeeManagement.Domain/EmployeeManagement.Domain.csproj" />
+    <Project Path="EmployeeManagement.Dto/EmployeeManagement.Dto.csproj" />
+    <Project Path="EmployeeManagement.Infra/EmployeeManagement.Infra.csproj" />
+  </Folder>
+  <Project Path="EmployeeManagementEFCrud/EmployeeManagementEFCrud.csproj" />
+</Solution>

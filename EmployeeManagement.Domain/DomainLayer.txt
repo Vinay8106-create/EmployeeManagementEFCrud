@@ -1,0 +1,2 @@
+﻿-> Domain Layer should not be dependent on EFCore
+-> It is solely used for representing Entity

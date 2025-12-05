@@ -1,0 +1,3 @@
+﻿Infra layer is the only layer, which is allowed to talk to the dataBase
+
+-> Infra layer deals with external systems, like : DBaccess, Repositories, Migrations, EFCore, AnyDataBase Logic
